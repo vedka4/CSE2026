@@ -66,6 +66,5 @@ public class ReflectingActivity : Activity
             ShowSpinner(8);
             Console.WriteLine();
         }
-
     }
 }
