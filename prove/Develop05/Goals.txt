@@ -1,0 +1,4 @@
+0
+SimpleGoal:Read scripture,Each Day,50,False
+EternalGoal:Chastidi,Just my wife,100
+ChecklistGoal:Dayly worthy,Pray 3 times,50,7,30,0
