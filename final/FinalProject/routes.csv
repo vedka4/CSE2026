@@ -1,0 +1,9 @@
+Route,Driver,RouteLeader,Performance,Store,Code,Invoice,Delivered
+Columbus,Mike,Juan,95,Kroger 452,452,1250.50,True
+Columbus,Mike,Juan,95,Walmart 118,118,980.00,False
+Columbus,Mike,Juan,95,Meijer 22,22,1430.00,True
+Cleveland,Ana,Luis,88,Kroger 610,610,2100.75,True
+Cleveland,Ana,Luis,88,Target 77,77,640.00,True
+Indianapolis,Pedro,Francisco,60,Grocery,22569,1562.67,false
+Indianapolis,Pedro,Francisco,60,Nayely,22569,562.68,True
+Indianapolis,Pedro,Francisco,60,Pinta,22569,2562.69,false
